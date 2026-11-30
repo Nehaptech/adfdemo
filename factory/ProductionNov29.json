@@ -1,0 +1,16 @@
+{
+	"name": "ProductionNov29",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2972406c-23e1-4467-abe5-2d4e8bb7f759",
+		"tenantId": "538acf90-5250-4f50-903a-56341172e00a"
+	}
+}
