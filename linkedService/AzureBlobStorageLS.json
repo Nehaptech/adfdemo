@@ -5,8 +5,8 @@
 		"annotations": [],
 		"type": "AzureBlobStorage",
 		"typeProperties": {
-			"connectionString": "DefaultEndpointsProtocol=https;AccountName=prodstorage2020;EndpointSuffix=core.windows.net;",
-			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDZGNzQwODA3LTlCN0EtNEI4NC1CNURELTUzOUY5NUE2MTFCNF80MDhlZjU5MC1hZDFkLTQ5MDYtOWZhOS00OWNlN2NmMmIyZTgiDQp9"
+			"connectionString": "DefaultEndpointsProtocol=https;AccountName=developmentenvironment;EndpointSuffix=core.windows.net;",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDhDMkI5NzY1LTRFQTYtNDNBQi1BQTkxLTgxREU0MTY3MENENF8wZTExMmRhYi1jODkxLTQ4MjItOGNjMi05ODI5ZjljYzJhYjAiDQp9"
 		}
 	}
 }

@@ -1,0 +1,16 @@
+{
+	"name": "factorydev22",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2814aa8b-ccd9-4455-a1c0-09f3c8436047",
+		"tenantId": "538acf90-5250-4f50-903a-56341172e00a"
+	}
+}
